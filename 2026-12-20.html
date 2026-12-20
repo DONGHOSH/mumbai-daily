@@ -1,0 +1,1024 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mumbai Daily — Sunday, 20 December 2026</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #d4c9b0; color: #2c1810; font-family: Georgia, 'Times New Roman', serif; line-height: 1.55; }
+  .paper { background: #f5f0e8; min-height: 100vh; padding-bottom: 60px; }
+
+  .masthead { border-bottom: 4px double #2c1810; padding: 16px 20px 12px; text-align: center; }
+  .masthead-bar { height: 3px; background: #2c1810; margin-bottom: 4px; }
+  .masthead-meta { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px;
+    font-family: Arial, sans-serif; font-size: 10px; color: #6b5c44; padding: 0 4px; }
+  .masthead-thin { height: 1px; background: #2c1810; margin: 4px 0; }
+  h1.title { font-family: Georgia, serif; font-size: clamp(28px, 6vw, 56px); font-weight: 700;
+    margin: 4px 0 2px; letter-spacing: 0.5px; color: #2c1810; }
+  .tagline { font-style: italic; font-size: 13px; color: #6b5c44; margin: 0 0 8px; }
+  .src-pills { display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+  .src-pill { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1.5px;
+    padding: 2px 8px; border: 1.5px solid; border-radius: 3px; text-transform: uppercase; }
+
+  .disclaimer { background: #fff8e7; border-bottom: 2px solid #e0c97a; padding: 10px 18px;
+    display: flex; gap: 10px; align-items: flex-start; font-family: Arial, sans-serif; font-size: 11px; color: #6b4400; }
+  .disclaimer button { background: none; border: none; color: #6b4400; font-size: 16px; cursor: pointer; }
+  .disclaimer-mini { text-align: center; padding: 6px; background: #fff8e7; cursor: pointer;
+    font-family: Arial, sans-serif; font-size: 10px; color: #8b5a00; border-bottom: 1px solid #e0c97a; }
+
+  .tabs { position: sticky; top: 0; z-index: 50;
+    display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 10px;
+    background: #f5f0e8; border-bottom: 1px solid #c8bfa8; }
+  .tab-btn { font-family: Arial, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1px;
+    text-transform: uppercase; padding: 7px 14px; border: 1.5px solid #2c1810;
+    background: transparent; color: #2c1810; cursor: pointer; border-radius: 3px; transition: 0.15s;
+    text-decoration: none; display: inline-block; }
+  .tab-btn:hover { background: #e8dfc8; }
+  .tab-btn.active { background: #2c1810; color: #f5f0e8; }
+
+  .legend { display: flex; justify-content: center; gap: 16px; padding: 8px 14px; flex-wrap: wrap;
+    font-family: Arial, sans-serif; font-size: 11px; }
+  .legend-note { color: #9b8c74; font-style: italic; }
+
+  main { max-width: 1080px; margin: 0 auto; padding: 4px 16px 0; }
+
+  .sec-head { position: relative; text-align: center; margin: 30px 0 16px;
+    font-family: Georgia, serif; font-size: 11px; font-weight: 700; letter-spacing: 4px;
+    text-transform: uppercase; color: #2c1810; }
+  .sec-head::before, .sec-head::after { content: ''; position: absolute; top: 50%; width: 38%; height: 1px;
+    background: #c8bfa8; }
+  .sec-head::before { left: 0; }
+  .sec-head::after { right: 0; }
+  .sec-head span { display: inline-block; background: #f5f0e8; padding: 0 16px; position: relative; z-index: 1; }
+
+  .story-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 1px;
+    background: #e0d8c4; border: 1px solid #e0d8c4; }
+  article.story { background: #fffdf7; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+  article.story.hero { padding: 22px 22px; grid-column: 1 / -1; background: #fffdf7; }
+
+  .tag-row { display: flex; gap: 5px; flex-wrap: wrap; min-height: 16px; }
+  .sec-tag { color: #f5f0e8; font-family: Arial, sans-serif; font-size: 9px; font-weight: 700;
+    letter-spacing: 1px; padding: 2px 7px; border-radius: 2px; text-transform: uppercase; }
+
+  .source-line { font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; }
+  .card-headline { margin: 2px 0 4px; line-height: 1.25; font-family: Georgia, serif; font-weight: 700; font-size: 16px; }
+  article.story.hero .card-headline { font-size: 26px; }
+  .card-headline a { color: #2c1810; text-decoration: none; }
+  .card-headline a:hover { text-decoration: underline; color: #1a3a5c; }
+  .card-summary { font-family: Georgia, serif; font-size: 13px; color: #3d3328; margin: 0 0 4px; line-height: 1.6; }
+  article.story.hero .card-summary { font-size: 15px; }
+
+  .card-foot { display: flex; align-items: center; justify-content: space-between; margin-top: auto; padding-top: 6px; }
+  .impact-toggle { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 1px;
+    text-transform: uppercase; padding: 4px 10px; border: 1.5px solid; background: transparent;
+    cursor: pointer; border-radius: 3px; transition: 0.15s; }
+  .impact-toggle:hover { filter: brightness(0.92); }
+  .impact-toggle.open { background: currentColor; }
+  .impact-toggle.open span { color: #fff; }
+  .level-pill { font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; }
+
+  .impact-panel { margin-top: 10px; padding-top: 10px; border-top: 1px dashed #c8bfa8; }
+  .impact-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+  .impact-label { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 2px; color: #6b5c44; }
+  .impact-level { font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; }
+  .bullets { display: flex; flex-direction: column; gap: 6px; }
+  .bullet { border-radius: 4px; padding: 7px 10px; border: 1px solid #e0d8c4; }
+  .bullet-head { display: flex; align-items: center; gap: 6px; margin-bottom: 3px; }
+  .bullet-icon { font-size: 10px; font-weight: 700; }
+  .bullet-who { font-family: Arial, sans-serif; font-size: 11px; font-weight: 700; }
+  .bullet-effect { font-family: Georgia, serif; font-size: 12px; line-height: 1.55; color: #3d3328; }
+
+  .empty { text-align: center; padding: 24px; color: #888; font-style: italic; background: #fffdf7; }
+
+  .events-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px; padding: 0 0 12px; }
+  .event-card { background: #fffdf7; border: 1px solid #e0d8c4; border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; }
+  .ev-stripe { padding: 6px 12px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .ev-cat { color: #fff; font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 1.5px; }
+  .ev-urgency { color: #fff; font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 1px; padding: 3px 8px; border-radius: 10px; text-transform: uppercase; }
+  .ev-body { padding: 12px 14px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+  .ev-title { font-family: Georgia, serif; font-size: 15px; font-weight: 700; line-height: 1.3; color: #2c1810; }
+  .ev-meta { display: flex; flex-wrap: wrap; gap: 10px; font-family: Arial, sans-serif; font-size: 10px; color: #6b5c44; }
+  .ev-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .ev-stars .star-glyphs { color: #c47a1a; font-size: 12px; letter-spacing: 1px; }
+  .ev-stars .star-num { font-family: Arial, sans-serif; font-size: 10px; color: #6b5c44; margin-left: 4px; }
+  .ev-crowd { display: inline-flex; align-items: center; gap: 5px; }
+  .crowd-label { font-family: Arial, sans-serif; font-size: 8px; color: #9b8c74; letter-spacing: 1px; }
+  .crowd-bar { width: 50px; height: 4px; background: #e0d8c4; border-radius: 2px; overflow: hidden; }
+  .crowd-fill { height: 100%; }
+  .crowd-text { font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; }
+  .ev-pricing { display: flex; justify-content: space-between; align-items: center; }
+  .ev-price { font-family: Arial, sans-serif; font-size: 11px; font-weight: 700; color: #1a3a5c; }
+  .ev-source { font-family: Arial, sans-serif; font-size: 9px; color: #9b8c74; }
+  .ev-desc { font-family: Georgia, serif; font-size: 11px; line-height: 1.55; color: #3d3328; }
+  .ev-tags { display: flex; flex-wrap: wrap; gap: 4px; }
+  .ev-tag { font-family: Arial, sans-serif; font-size: 9px; background: #f0ebe0; color: #6b5c44; padding: 2px 7px; border-radius: 8px; }
+  .ev-planner { background: #f0f7ff; border-left: 3px solid #1a3a5c; padding: 8px 10px; border-radius: 3px; }
+  .ev-planner-label { font-family: Arial, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 1px; color: #1a3a5c; margin-bottom: 4px; }
+  .ev-planner > div:last-child { font-family: Georgia, serif; font-size: 11px; line-height: 1.55; color: #3d3328; }
+  .ev-foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 4px; }
+  .ev-toggle { font-family: Arial, sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.5px; padding: 4px 10px; border: 1.5px solid; background: transparent; cursor: pointer; border-radius: 12px; text-transform: uppercase; }
+  .ev-toggle.open { background: currentColor; color: #fff !important; }
+  .ev-link { font-family: Arial, sans-serif; font-size: 10px; color: #1a3a5c; text-decoration: none; font-weight: 700; }
+  .ev-link:hover { text-decoration: underline; }
+  .events-legend { background: #f0ebe0; padding: 10px 14px; border-radius: 3px; font-family: Arial, sans-serif; font-size: 10px; color: #6b5c44; line-height: 1.5; }
+
+  footer { text-align: center; padding: 20px; border-top: 3px double #2c1810; margin-top: 30px;
+    font-family: Arial, sans-serif; font-size: 10px; color: #6b5c44; }
+
+  #back-to-top {
+    display: none; position: fixed; bottom: 22px; right: 18px; z-index: 999;
+    width: 42px; height: 42px; border-radius: 50%; background: #2c1810; color: #f5f0e8;
+    border: none; font-size: 20px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.35);
+    line-height: 42px; text-align: center; padding: 0;
+  }
+  #back-to-top:hover { background: #1a3a5c; }
+
+  .archive-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+    padding: 6px 14px; background: #ede8db; border-bottom: 1px solid #c8bfa8;
+    font-family: Arial, sans-serif; font-size: 10px; justify-content: center; }
+  .arch-label { font-weight: 700; letter-spacing: 1px; color: #6b5c44; text-transform: uppercase; margin-right: 4px; }
+  .arch-link { color: #2c1810; text-decoration: none; padding: 3px 8px;
+    border: 1px solid #c8bfa8; border-radius: 3px; background: #f5f0e8; }
+  .arch-link:hover { background: #2c1810; color: #f5f0e8; }
+
+  @media (max-width: 600px) {
+    .tab-btn { padding: 6px 10px; font-size: 10px; letter-spacing: 0.5px; }
+    .src-pills { font-size: 9px; }
+  }
+</style>
+</head>
+<body>
+<div class="paper">
+<button id="back-to-top" title="Back to top">&#8679;</button>
+
+  <div class="masthead">
+    <div class="masthead-bar"></div>
+    <div class="masthead-meta">
+      <span>Sunday, 20 December 2026</span>
+    </div>
+    <div class="masthead-thin"></div>
+    <h1 class="title">The Mumbai Daily</h1>
+    <p class="tagline">Business · Finance · Regulatory · City · Events</p>
+    <div class="src-pills"><span class="src-pill" style="border-color:#1a5c3a;color:#1a5c3a">Mint</span><span class="src-pill" style="border-color:#8b1a1a;color:#8b1a1a">Business Line</span><span class="src-pill" style="border-color:#1a3a5c;color:#1a3a5c">The Hindu</span><span class="src-pill" style="border-color:#c47a1a;color:#c47a1a">Economic Times</span><span class="src-pill" style="border-color:#6b2a8b;color:#6b2a8b">Hindustan Times</span></div>
+    <div class="masthead-thin"></div>
+  </div>
+
+  <noscript><div style="background:#fff8e7;padding:8px 14px;text-align:center;font-family:Arial,sans-serif;font-size:11px;color:#6b4400;border-bottom:1px solid #e0c97a">For interactive tabs and impact toggles, open in a browser. Showing all sections expanded.</div></noscript>
+
+  <nav class="tabs"><a class="tab-btn" data-tab="all" href="#sec-all">All</a><a class="tab-btn" data-tab="headlines" href="#sec-headlines">Headlines</a><a class="tab-btn" data-tab="business" href="#sec-business">Business</a><a class="tab-btn" data-tab="mumbai" href="#sec-mumbai">Mumbai</a><a class="tab-btn" data-tab="world" href="#sec-world">World</a><a class="tab-btn" data-tab="sbi" href="#sec-sbi">SBI</a><a class="tab-btn" data-tab="banking" href="#sec-banking">Banking</a><a class="tab-btn" data-tab="fintech" href="#sec-fintech">Fintech</a><a class="tab-btn" data-tab="events" href="#sec-events">Events</a></nav>
+  <div class="archive-nav"><a class="arch-link" href="index.html" style="background:#2c1810;color:#f5f0e8;border-color:#2c1810">Latest Edition →</a><span class="arch-label">Older Editions:</span><a class="arch-link" href="2026-12-19.html">19 Dec</a><a class="arch-link" href="2026-12-18.html">18 Dec</a><a class="arch-link" href="2026-12-17.html">17 Dec</a><a class="arch-link" href="2026-12-16.html">16 Dec</a><a class="arch-link" href="2026-12-15.html">15 Dec</a><a class="arch-link" href="2026-12-14.html">14 Dec</a><a class="arch-link" href="2026-12-13.html">13 Dec</a><a class="arch-link" href="2026-12-12.html">12 Dec</a><a class="arch-link" href="2026-12-11.html">11 Dec</a><a class="arch-link" href="2026-12-10.html">10 Dec</a></div>
+
+  <div class="legend">
+    <span style="color:#1a5c3a;font-weight:700">▲ Positive</span>
+    <span style="color:#8b1a1a;font-weight:700">▼ Negative</span>
+    <span style="color:#6b5c44;font-weight:700">◆ Watch</span>
+    <span class="legend-note">Click "See Impact" on any story for analysis</span>
+  </div>
+
+  <main>
+    <section class="hero-section" id="sec-all"><h2 class="sec-head hero-head">Today&apos;s Top Story</h2>
+<article class="story hero" data-tab="headlines" data-tabs="headlines" data-id="story-0">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a3a5c">THE HINDU &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece" target="_blank" rel="noopener">Bengal Mine Blast Kills 42; Army Divers Search for Eight Missing</a></h3>
+  <p class="card-summary">A mine explosion in West Bengal has killed 42 people, with eight bodies still unrecovered underground. Three rescue teams and Indian Army divers are conducting ongoing search operations as Chief Minister Adhikari chairs a review meeting.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-0" style="border-color:#8b1a1a; color:#8b1a1a">See Impact</button>
+    <span class="level-pill" style="color:#8b1a1a">HIGH IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-0">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#8b1a1a">HIGH IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Miners&#x27; Families</span></div><div class="bullet-effect">Forty-two families face immediate bereavement while eight more await body recovery, triggering urgent compensation and rehabilitation processes.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Mine Rescue Personnel &amp; Army Divers</span></div><div class="bullet-effect">Teams operating underground face continued risk of secondary explosions or structural collapse during an extended, hazardous search mission.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">West Bengal Government</span></div><div class="bullet-effect">High death toll and prolonged rescue operation intensify political and administrative accountability over failures in mine safety oversight.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Coal Mine Safety Regulator (DGMS)</span></div><div class="bullet-effect">Scale of casualties will likely compel the Directorate General of Mines Safety to order emergency inspections and suspend operations at comparable underground mines.</div></div></div>
+  </div>
+</article>
+</section><section class="story-section" data-section="headlines" id="sec-headlines"><h2 class="sec-head">Top Headlines</h2><div class="story-grid">
+<article class="story" data-tab="headlines" data-tabs="headlines" data-id="story-1">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a3a5c">THE HINDU &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece" target="_blank" rel="noopener">West Bengal Draft Voter Roll Lists 6.85 Crore Electors</a></h3>
+  <p class="card-summary">West Bengal&#x27;s draft electoral roll has recorded a total electorate of 6.85 crore, with South 24 Parganas topping all districts in voter count. Hooghly, Nadia, and Purba Bardhaman are among the other high-elector districts in the state.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-1" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-1">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">West Bengal Voters</span></div><div class="bullet-effect">The draft publication window allows eligible citizens to claim inclusion, correct errors, or file deletions before the final roll is published.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Political Parties (TMC, BJP, Left-Congress Alliance)</span></div><div class="bullet-effect">District-wise electorate data will drive booth-level resource allocation and candidate strategy ahead of the next electoral cycle.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Election Commission of India</span></div><div class="bullet-effect">South 24 Parganas&#x27; outsized electorate size will require heightened administrative and logistical focus for polling infrastructure deployment.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="headlines" data-tabs="headlines" data-id="story-2">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a3a5c">THE HINDU &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindu.com/news/national/haryana/inld-leader-alleges-regional-bias-in-haryanas-medical-faculty-pay-policy/article71836351.ece" target="_blank" rel="noopener">INLD accuses Haryana government of regional bias in medical faculty pay</a></h3>
+  <p class="card-summary">An INLD leader has alleged that Haryana&#x27;s pay policy for government medical college faculty is discriminatory along regional lines. The charge puts political pressure on the state government to defend its faculty compensation framework.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-2" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-2">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Haryana Government Medical Faculty</span></div><div class="bullet-effect">Doctors from allegedly disadvantaged regions may face pay inequity, undermining recruitment and retention at state medical colleges.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Haryana Government</span></div><div class="bullet-effect">The allegation forces a public defence of its pay policy and risks fuelling regional grievance politics ahead of future electoral cycles.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="headlines" data-tabs="headlines" data-id="story-3">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a3a5c">THE HINDU &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece" target="_blank" rel="noopener">Educated India Rebrands Dowry as Loans, Business Funding</a></h3>
+  <p class="card-summary">Dowry demand persists among India&#x27;s educated classes, with groom&#x27;s families repackaging expectations as student loan repayments, business seed capital, or housing down payments. Higher education has become a tool to inflate bride-price rather than dismantle the practice.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-3" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-3">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Brides&#x27; Families</span></div><div class="bullet-effect">Demands framed as investments or loans carry social legitimacy, making refusal harder and financial exposure larger than overt dowry ever imposed.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Women Entering Marriage</span></div><div class="bullet-effect">Women from modest backgrounds face a worsened marriage market as an educated groom&#x27;s credentials now function as a formal price-discovery mechanism for inflated demands.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Anti-Dowry Law Enforcement and Advocates</span></div><div class="bullet-effect">Rebranding cash transfers as loans or equity gifts obscures the quid-pro-quo, making prosecution under the Dowry Prohibition Act procedurally far harder to pursue.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="headlines" data-tabs="headlines" data-id="story-4">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/news/india/sonia-gandhi-voter-list-case-fir-over-alleged-electoral-registration-in-1980-before-acquiring-indian-citizenship-11797705238785.html" target="_blank" rel="noopener">FIR Filed Against Sonia Gandhi Over Pre-Citizenship Voter Roll Entry</a></h3>
+  <p class="card-summary">An FIR has been lodged alleging Sonia Gandhi registered as a voter in 1980, before she formally acquired Indian citizenship. The Congress party has rejected the move as politically motivated persecution by the Modi government.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-4" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-4">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Sonia Gandhi</span></div><div class="bullet-effect">As the named accused, she faces formal legal proceedings and sustained reputational attacks that could demand court appearances.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Congress Party</span></div><div class="bullet-effect">The case forces the opposition to fight a defensive legal and narrative battle, diverting attention from anti-government messaging.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Election Commission of India</span></div><div class="bullet-effect">Historical voter registration practices face renewed scrutiny, with questions arising about how citizenship was verified during 1980 enrolment drives.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="headlines" data-tabs="headlines" data-id="story-5">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/news/trends/indian-couples-europe-holiday-costs-9-5-lakh-accommodation-food-and-travel-expenses-revealed-11797704128184.html" target="_blank" rel="noopener">Indian Couple Spends ₹9.5 Lakh on 30-Day Europe Holiday</a></h3>
+  <p class="card-summary">An Indian couple shared a detailed breakdown of their 30-day Europe holiday expenses on Instagram, totalling ₹9.5 lakh across accommodation, food, and travel. The post offers a rare granular look at real-world costs for independent long-haul travel from India.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-5" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-5">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Aspiring Indian Tourists</span></div><div class="bullet-effect">A publicly shared cost breakdown gives budget-conscious travellers a credible reference point for planning self-funded Europe trips.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Indian Tour Operators &amp; Travel Agencies</span></div><div class="bullet-effect">DIY itineraries going viral on social media pressure packaged-tour sellers to justify pricing against visible independent-travel benchmarks.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="headlines" data-tabs="headlines" data-id="story-6">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/news/trends/they-quoted-500-us-visa-applicant-flags-locker-scam-outside-chennai-us-consulate-warns-others-11797701309096.html" target="_blank" rel="noopener">Touts Fleece US Visa Applicants Outside Chennai Consulate</a></h3>
+  <p class="card-summary">A visa applicant at the Chennai US Consulate reported being pressured by touts into paying ₹500 for locker services through manufactured urgency tactics. The warning highlights organised exploitation of applicants unfamiliar with consulate entry procedures.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-6" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-6">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">US Visa Applicants at Chennai Consulate</span></div><div class="bullet-effect">Applicants arriving early face tout pressure to overpay for locker storage, exploiting anxiety around appointment timing.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">US Consulate Chennai / US Mission India</span></div><div class="bullet-effect">Proximity of scam operators to consulate premises creates a reputational and security concern, likely prompting advisory or access review.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="headlines" data-tabs="headlines" data-id="story-7">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/news/trends/packed-11-years-into-4-suitcases-founder-shares-college-friend-s-h-1b-exit-after-5-minute-us-layoff-call-11797701761959.html" target="_blank" rel="noopener">Laid-off H-1B Worker Packs 11 Years Into Four Suitcases</a></h3>
+  <p class="card-summary">An Indian professional on an H-1B visa was laid off from his US job after over a decade and was forced to wind up his life there almost immediately, condensing eleven years abroad into four suitcases. The worker reportedly felt relief rather than grief, citing the relentless burden of immigration paperwork and constant status anxiety as a hidden cost of H-1B life.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-7" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-7">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Indian H-1B Visa Holders in US Tech</span></div><div class="bullet-effect">A layoff instantly converts a decade of professional life into an immigration emergency, with workers facing a narrow window to find new sponsorship or leave the country.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Skilled Indian Professionals Considering US Careers</span></div><div class="bullet-effect">Viral accounts of H-1B precarity reinforce the case for alternatives — returning to India, or targeting countries like Canada and Germany with more portable work-visa frameworks.</div></div></div>
+  </div>
+</article>
+</div></section><section class="story-section" data-section="business" id="sec-business"><h2 class="sec-head">Business &amp; Markets</h2><div class="story-grid">
+<article class="story" data-tab="business" data-tabs="headlines business" data-id="story-15">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/economy/logistics/air-india-files-police-complaint-over-alleged-25-crore-theft-of-aircraft-parts/article71835511.ece" target="_blank" rel="noopener">Air India Files Police Case Over ₹2.5-Crore Aircraft Parts Theft</a></h3>
+  <p class="card-summary">Air India has lodged a police complaint alleging theft of aircraft components worth ₹2.5 crore from its Delhi airport stores. The complaint names employees facing termination proceedings, contractual workers, and vendors suspected of diverting the parts.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-15" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-15">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Air India</span></div><div class="bullet-effect">The theft exposes a material gap in internal supply-chain controls, forcing immediate tightening of parts inventory access and deepening scrutiny of ongoing vendor contracts.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">DGCA / Aviation Safety Oversight</span></div><div class="bullet-effect">Diverted aircraft components can re-enter grey-market maintenance channels, potentially prompting DGCA to audit parts-traceability systems across all domestic carriers.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Aviation MRO Vendors and Contractual Ground Staff</span></div><div class="bullet-effect">Named parties face criminal proceedings and contract terminations, while the broader contractor ecosystem at Delhi airport braces for stricter vetting and access restrictions.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="business" data-tabs="headlines business" data-id="story-16">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/markets/nse-investor-base-crosses-14-crore-as-one-crore-join-in-eight-months/article71835539.ece" target="_blank" rel="noopener">NSE crosses 14 crore investors as youth and small towns lead surge</a></h3>
+  <p class="card-summary">NSE&#x27;s registered investor base has crossed 14 crore, adding one crore new investors in eight months. Investors under 30 now account for 37.6% of the base, with growth driven increasingly by participation from non-metro cities.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-16" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-16">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Young First-Time Investors (Under 30)</span></div><div class="bullet-effect">Over a third of NSE&#x27;s investor base is now under 30, marking a generational shift in household savings from FDs and gold toward equities.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Tier-2 and Tier-3 City Residents</span></div><div class="bullet-effect">Geographic expansion beyond metros indicates small-town households are accessing equity markets for the first time, broadening financial inclusion meaningfully.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Discount Brokers and Fintech Investment Platforms</span></div><div class="bullet-effect">Platforms like Zerodha, Groww and Upstox that drove mobile-first onboarding benefit directly from a rapidly expanding active user and transaction base.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="business" data-tabs="headlines business" data-id="story-17">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/portfolio/commodity-analysis/bullion-cues-downtrend-takes-a-pause/article71834711.ece" target="_blank" rel="noopener">Gold Downtrend Pauses but Bears Stay in Control</a></h3>
+  <p class="card-summary">Bullion prices have taken a brief breather after a sustained downtrend, but selling pressure remains dominant with bears continuing to hold the upper hand in the market.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-17" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-17">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Bullion Traders &amp; Speculators</span></div><div class="bullet-effect">Continued bear dominance limits upside for long positions, keeping short-term trading strategies defensive.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Physical Gold Buyers &amp; Jewellers</span></div><div class="bullet-effect">A softer price trend, if sustained, may bring buying opportunities for jewellers restocking inventory and retail buyers timing purchases.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="business" data-tabs="headlines business" data-id="story-28">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/market/japan-lays-groundwork-for-revival-of-its-tiny-options-market-11797726398620.html" target="_blank" rel="noopener">Japan Moves to Revive Its Underdeveloped Listed Options Market</a></h3>
+  <p class="card-summary">Japan is taking concrete steps to develop its listed options market, one of the smallest among major economies. Early results suggest the push may begin generating tangible traction.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-28" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-28">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Derivatives Traders and Institutional Investors in Japan</span></div><div class="bullet-effect">A deeper options market would improve hedging tools and liquidity, reducing the premium paid for price-risk management on Japanese equities.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Japan Exchange Group (JPX)</span></div><div class="bullet-effect">Higher options volumes would directly lift transaction-fee revenue and strengthen JPX&#x27;s standing as a full-service global exchange.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="business" data-tabs="headlines business" data-id="story-29">
+  <div class="tag-row"></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/market/china-national-team-changes-stock-buying-strategy-citic-says-11797716105552.html" target="_blank" rel="noopener">China&#x27;s National Team Shifts to Smaller, Frequent Small-Cap Buying</a></h3>
+  <p class="card-summary">China&#x27;s state-backed intervention funds, known as the national team, have switched to making smaller and more frequent equity purchases while increasing exposure to small-capitalisation stocks. The tactical shift was identified by Citic Securities analysts monitoring state intervention patterns.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-29" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-29">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Chinese Small-Cap Stock Investors</span></div><div class="bullet-effect">National team buying directly into small-caps creates a state-backed support floor in a segment previously less shielded from sharp sell-offs.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Offshore China Fund Managers</span></div><div class="bullet-effect">Change in intervention mechanics alters how global funds model the state&#x27;s market backstop, forcing reassessment of downside risk and position sizing in China equity portfolios.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Chinese Retail Investors</span></div><div class="bullet-effect">More distributed, frequent purchases smooth volatility patterns, reducing the jarring intraday swings that typically accompany large-block state interventions and erode retail confidence.</div></div></div>
+  </div>
+</article>
+</div></section><section class="story-section" data-section="mumbai" id="sec-mumbai"><h2 class="sec-head">Mumbai City</h2><div class="story-grid">
+<article class="story" data-tab="mumbai" data-tabs="mumbai" data-id="story-18">
+  <div class="tag-row"><span class="sec-tag" style="background:#8b1a1a">Mumbai</span></div>
+  <div class="source-line" style="color:#6b2a8b">HINDUSTAN TIMES &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.hindustantimes.com/cities/mumbai-news/rural-maharashtra-caught-in-micro-loan-trap-as-state-outlaws-coercive-recovery-practices-101797699825779.html" target="_blank" rel="noopener">Maharashtra outlaws coercive micro-loan recovery as rural debt crisis deepens</a></h3>
+  <p class="card-summary">Maharashtra has banned coercive recovery practices by microfinance lenders as rural borrowers sink deeper into debt cycles fuelled by unchecked overlending. Experts are pressing for stricter credit limits, arguing that legal protection from harassment alone will not break the debt trap.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-18" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-18">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Rural Women Borrowers</span></div><div class="bullet-effect">State ban on harassment and coercive recovery offers immediate relief, but without overlending curbs, households remain trapped in stacked multi-lender debt cycles.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Microfinance Institutions (MFIs)</span></div><div class="bullet-effect">New legal restrictions on recovery tactics raise default risk and compliance costs, squeezing margins on small-ticket rural loan portfolios in Maharashtra.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Maharashtra Govt</span></div><div class="bullet-effect">State law tackles symptom rather than cause — credit supply regulation sits with RBI, limiting how far Maharashtra can structurally fix the overlending problem.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="mumbai" data-tabs="mumbai" data-id="story-19">
+  <div class="tag-row"><span class="sec-tag" style="background:#8b1a1a">Mumbai</span></div>
+  <div class="source-line" style="color:#6b2a8b">HINDUSTAN TIMES &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.hindustantimes.com/trending/man-collapses-on-road-in-mumbai-four-traffic-cops-rush-to-save-him-with-cpr-101797681752033.html" target="_blank" rel="noopener">Mumbai Traffic Cops Revive Collapsed Man with CPR at Girgaum</a></h3>
+  <p class="card-summary">Four Mumbai traffic policemen saved a man who collapsed near Girgaum Chowpatty by performing CPR on the spot. The man was successfully revived before emergency services arrived.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-19" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-19">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Mumbai Traffic Police</span></div><div class="bullet-effect">Incident validates mandatory first-aid and CPR training for traffic personnel, strengthening the case for wider rollout across the force.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Mumbaikars and Pedestrians</span></div><div class="bullet-effect">Traffic cops stationed at busy city junctions can act as de facto first responders in cardiac emergencies, improving survival odds on crowded streets.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="mumbai" data-tabs="mumbai" data-id="story-20">
+  <div class="tag-row"><span class="sec-tag" style="background:#8b1a1a">Mumbai</span></div>
+  <div class="source-line" style="color:#6b2a8b">HINDUSTAN TIMES &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.hindustantimes.com/cities/mumbai-news/maharashtra-to-convert-33-of-government-technical-schools-into-women-s-itis-skill-development-minister-101797660336888.html" target="_blank" rel="noopener">Maharashtra converts 54 government ITIs into women-only skill institutes</a></h3>
+  <p class="card-summary">Maharashtra will repurpose 54 of its government Industrial Training Institutes — one-third of the total — as women-only ITIs offering industry-aligned courses, female trainers, and self-employment mentorship. The move is part of the state&#x27;s skill development push targeting women&#x27;s economic participation.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-20" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-20">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Women Vocational Trainees</span></div><div class="bullet-effect">Dedicated women&#x27;s ITIs with female trainers and industry-oriented curricula widen accessible, safer skill-training pathways for women across Maharashtra&#x27;s districts.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Male ITI Applicants</span></div><div class="bullet-effect">Conversion of a third of government ITIs to women-only institutes reduces total available seats and institute options for male vocational trainees seeking government-funded training.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Maharashtra Skill Development Department</span></div><div class="bullet-effect">Sourcing sufficient qualified women technical trainers across 54 institutes statewide poses a significant recruitment and capacity-building challenge for successful implementation.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="mumbai" data-tabs="mumbai" data-id="story-21">
+  <div class="tag-row"><span class="sec-tag" style="background:#8b1a1a">Mumbai</span></div>
+  <div class="source-line" style="color:#6b2a8b">HINDUSTAN TIMES &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.hindustantimes.com/cities/mumbai-news/balaji-telefilms-firing-accused-stayed-in-touch-via-encrypted-apps-say-police-101797618516401.html" target="_blank" rel="noopener">Balaji Telefilms shooting accused hid behind encrypted messaging apps</a></h3>
+  <p class="card-summary">Accused in the Balaji Telefilms firing case used encrypted apps Zangi and Signal to coordinate, severely hampering the Mumbai Crime Branch&#x27;s ability to trace them. End-to-end encryption on these platforms blocked investigators from accessing communication records during the probe.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-21" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-21">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Mumbai Crime Branch</span></div><div class="bullet-effect">Encryption on apps like Zangi and Signal blocked call-record trails, forcing investigators to rely on physical surveillance and informants instead.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Encryption Policy and Digital Rights</span></div><div class="bullet-effect">High-profile criminal use of encrypted apps strengthens government arguments for mandating law-enforcement backdoors, threatening civilian privacy protections.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Entertainment Industry Executives</span></div><div class="bullet-effect">Targeted attack on a prominent media company signals escalating physical security risks for high-profile figures in the Indian entertainment sector.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="mumbai" data-tabs="mumbai" data-id="story-22">
+  <div class="tag-row"><span class="sec-tag" style="background:#8b1a1a">Mumbai</span></div>
+  <div class="source-line" style="color:#6b2a8b">HINDUSTAN TIMES &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.hindustantimes.com/cities/mumbai-news/amit-shah-meets-pawar-amid-cong-ncp-sp-blamegame-101797618506106.html" target="_blank" rel="noopener">Shah-Pawar meeting deepens Congress-NCP(SP) rift in opposition</a></h3>
+  <p class="card-summary">Union Home Minister Amit Shah met NCP(SP) chief Sharad Pawar as friction between Congress and NCP(SP) intensified following Rahul Gandhi&#x27;s rally remarks, which NCP(SP) condemned as deeply insulting. The meeting signals potential realignment pressure within the opposition INDIA bloc.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-22" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-22">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">INDIA Bloc Opposition Alliance</span></div><div class="bullet-effect">Public blame game between Congress and NCP(SP) erodes coordinated anti-BJP strategy, handing BJP a tactical political advantage.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">NCP(SP) Leadership</span></div><div class="bullet-effect">Pawar&#x27;s visible engagement with Shah expands NCP(SP)&#x27;s leverage by signalling it has negotiating options outside the current alliance.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Congress Party</span></div><div class="bullet-effect">Rahul Gandhi&#x27;s public attack on a key regional ally risks alienating NCP(SP) voters and further fracturing opposition unity in Maharashtra.</div></div></div>
+  </div>
+</article>
+</div></section><section class="story-section" data-section="world" id="sec-world"><h2 class="sec-head">World</h2><div class="story-grid">
+<article class="story" data-tab="world" data-tabs="world" data-id="story-9">
+  <div class="tag-row"><span class="sec-tag" style="background:#1a3a5c">World</span></div>
+  <div class="source-line" style="color:#1a3a5c">THE HINDU &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece" target="_blank" rel="noopener">BSF Rebuts Pakistan, Says Ferozepur Intruder Was Armed and Drug-Laden</a></h3>
+  <p class="card-summary">The Border Security Force shot dead an intruder on the Punjab-Pakistan border in Ferozepur district on December 17. BSF has publicly rejected Pakistan&#x27;s claim that the person was an unarmed civilian, stating the intruder carried both a weapon and drugs.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-9" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-9">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">India-Pakistan Diplomatic Relations</span></div><div class="bullet-effect">Competing official narratives over the killing deepen the information-warfare dimension of border incidents, reducing prospects for bilateral de-escalation.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Punjab&#x27;s Drug Crisis</span></div><div class="bullet-effect">Recovery of drugs from an armed intruder confirms smuggling networks are still using the Ferozepur border corridor, pressing state agencies for tighter interdiction.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">BSF (Border Security Force)</span></div><div class="bullet-effect">Publicly documenting the intruder&#x27;s weapons and contraband strengthens the force&#x27;s operational and legal justification, pre-empting international criticism of the shooting.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="world" data-tabs="world" data-id="story-23">
+  <div class="tag-row"><span class="sec-tag" style="background:#1a3a5c">World</span></div>
+  <div class="source-line" style="color:#1a3a5c">THE HINDU &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece" target="_blank" rel="noopener">Thousands Flood Streets in Israel&#x27;s Biggest Anti-Eisenkot Protest</a></h3>
+  <p class="card-summary">Tens of thousands of Israelis gathered in the country&#x27;s largest demonstration since Gadi Eisenkot, a former military chief, became Prime Minister. Ex-PM Benjamin Netanyahu accused Eisenkot of aligning with terror supporters, sharpening the country&#x27;s political divide.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-23" style="border-color:#8b1a1a; color:#8b1a1a">See Impact</button>
+    <span class="level-pill" style="color:#8b1a1a">HIGH IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-23">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#8b1a1a">HIGH IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Eisenkot Government and Coalition</span></div><div class="bullet-effect">Unprecedented street pressure tests the new government&#x27;s political stability and could force early coalition concessions or realignments.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Israeli Voters and Civil Society</span></div><div class="bullet-effect">Deep polarisation hardens as protests draw hundreds of thousands, normalising mass street politics as a tool against elected governments.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Netanyahu Political Bloc</span></div><div class="bullet-effect">Netanyahu&#x27;s terror-supporter accusation energises his base and positions him for a political comeback, but risks radicalising public discourse.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Middle East Diplomacy and Regional Stakeholders</span></div><div class="bullet-effect">Political instability in Jerusalem complicates ongoing ceasefire negotiations and hostage-deal diplomacy, reducing Israeli government bandwidth for external agreements.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="world" data-tabs="world" data-id="story-24">
+  <div class="tag-row"><span class="sec-tag" style="background:#1a3a5c">World</span></div>
+  <div class="source-line" style="color:#1a3a5c">THE HINDU &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece" target="_blank" rel="noopener">U.S. Military Strikes Pacific Drug Vessel, Three Survive</a></h3>
+  <p class="card-summary">The U.S. Southern Command struck a narco-trafficking boat in the Pacific Ocean, leaving three crew members alive. Prior confirmed intelligence had established the vessel&#x27;s active role in drug smuggling before the strike was authorised.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-24" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-24">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Pacific Drug Trafficking Networks</span></div><div class="bullet-effect">Loss of a vessel and cargo signals active U.S. military interdiction of maritime narco-routes, raising operational risk for smugglers.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Surviving Crew Members</span></div><div class="bullet-effect">Three survivors face likely detention, prosecution, and extradition proceedings under U.S. counter-narcotics jurisdiction.</div></div></div>
+  </div>
+</article>
+</div></section><section class="story-section" data-section="sbi" id="sec-sbi"><h2 class="sec-head">SBI — Your JV Business</h2><div class="story-grid">
+<article class="story" data-tab="sbi" data-tabs="sbi" data-id="story-10">
+  <div class="tag-row"><span class="sec-tag" style="background:#1a3a5c">Your JV</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/rbi-likely-to-hold-rates-steady-until-union-budget-shift-stance-to-neutral-sbi-research/article71834444.ece" target="_blank" rel="noopener">SBI Research sees RBI on hold till Budget, GDP at 7.7%</a></h3>
+  <p class="card-summary">SBI Research expects the Reserve Bank of India to keep policy rates unchanged until the Union Budget before shifting its stance to neutral. The research arm projects India&#x27;s real GDP growth at 7.7% and nominal GDP growth at 12% for FY27.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-10" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-10">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Home Loan Borrowers</span></div><div class="bullet-effect">A rate hold through the Union Budget means no reduction in mortgage EMIs for retail borrowers in the near term.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">MSMEs</span></div><div class="bullet-effect">Elevated borrowing costs persist through early 2026, delaying credit-financed expansion and working capital planning for small businesses.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Bond Markets</span></div><div class="bullet-effect">An anticipated stance shift to neutral signals an eventual easing cycle, keeping benchmark government securities yields range-bound with a softening bias.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="sbi" data-tabs="sbi" data-id="story-30">
+  <div class="tag-row"><span class="sec-tag" style="background:#1a3a5c">Your JV</span></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/money/personal-finance/sbi-warns-customers-against-fake-reward-points-messages-carrying-malicious-apk-links-what-you-should-know-11797667686552.html" target="_blank" rel="noopener">SBI Flags Fake Reward Points Messages Carrying Malicious APK Links</a></h3>
+  <p class="card-summary">SBI has issued a public warning about fraudulent SMS messages falsely claiming customers have expiring reward points, which embed malicious APK links to steal banking credentials. Installing such APKs can expose account details and enable unauthorised financial transactions.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-30" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-30">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">SBI Account Holders</span></div><div class="bullet-effect">Tens of millions of SBI customers risk credential theft and fund loss if malicious APKs are installed via fake reward-point redemption prompts.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">SBI</span></div><div class="bullet-effect">Repeated phishing attacks impersonating the bank erode customer trust in legitimate SBI digital communications and may increase fraud-related liability.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">CERT-In and Cyber Crime Cells</span></div><div class="bullet-effect">Rising APK-based banking scams will increase fraud complaint volumes, requiring faster takedown coordination and broader public awareness campaigns.</div></div></div>
+  </div>
+</article>
+</div></section><section class="story-section" data-section="banking" id="sec-banking"><h2 class="sec-head">Banking — RBI, SEBI &amp; Sector</h2><div class="story-grid">
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-8">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sun, 20 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/92-crore-allegedly-siphoned-from-bank-of-maharashtra-bcci-account-loses-35-crore/article71836476.ece" target="_blank" rel="noopener">Fraudsters Siphon ₹92 Crore from Bank of Maharashtra, Hit BCCI Account</a></h3>
+  <p class="card-summary">Fraudsters allegedly siphoned ₹92 crore from Bank of Maharashtra, including ₹3.5 crore from a BCCI account. Pune police have formed special teams to identify those responsible while the bank conducts its own assessment and implements remedial measures.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-8" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-8">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Bank of Maharashtra</span></div><div class="bullet-effect">The public sector lender faces reputational damage and regulatory scrutiny, with internal controls and oversight systems now under direct examination.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">BCCI</span></div><div class="bullet-effect">India&#x27;s richest sports body lost ₹3.5 crore from its account, exposing weaknesses in how even high-profile institutional clients are protected by their banking partners.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Bank of Maharashtra Depositors and Account Holders</span></div><div class="bullet-effect">Retail and institutional customers face heightened anxiety over fund safety, potentially prompting demands for stronger cybersecurity and transaction-monitoring disclosures from the bank.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-11">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/government-sets-20-export-financing-growth-target-for-public-sector-banks-by-march-2027/article71835527.ece" target="_blank" rel="noopener">Centre Orders 20% Export Financing Growth from Public Sector Banks</a></h3>
+  <p class="card-summary">The central government has set a 20% export credit growth target for public sector banks by March 2027, nearly triple the 7.9% growth recorded in FY26. The directive is backed by government guarantees and RBI relief measures designed to push banks toward greater lending to exporters.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-11" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-11">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">MSME Exporters</span></div><div class="bullet-effect">Expanded PSB credit flow could ease chronic working capital shortfalls that prevent smaller exporters from accepting or scaling international orders.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Public Sector Banks</span></div><div class="bullet-effect">Hitting a target nearly triple recent growth rates risks pressuring banks into lower-quality export loan books to meet government mandates.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Centre / Commerce Ministry</span></div><div class="bullet-effect">Policy credibility depends entirely on whether guarantee cover and RBI relief are substantial enough to actually shift bank lending behaviour from 7.9% to 20%.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-12">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-plans-to-raise-up-to-50000-crore-in-fy28/article71835622.ece" target="_blank" rel="noopener">Kotak Mahindra Bank to raise ₹50,000 crore via debt in FY28</a></h3>
+  <p class="card-summary">Kotak Mahindra Bank has proposed raising up to ₹50,000 crore in FY28 through privately placed unsecured non-convertible debentures, bonds, or other debt securities issued in one or more tranches. The move signals the bank&#x27;s intention to expand its borrowing programme to fund balance sheet growth.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-12" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-12">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Kotak Mahindra Bank</span></div><div class="bullet-effect">A ₹50,000 crore debt raise significantly expands the bank&#x27;s funding base, supporting loan book growth without diluting equity shareholders.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Domestic Bond Market</span></div><div class="bullet-effect">Large-volume NCD supply from a top-rated private bank adds to bond market issuance pipeline, potentially nudging spreads on comparable bank paper.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Institutional Debt Investors</span></div><div class="bullet-effect">Insurance companies, provident funds, and debt mutual funds gain access to high-grade bank paper across multiple tranches, widening their fixed-income investment choices.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-13">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/sbis-10000-crore-infrastructure-bonds-get-aaa-rating-from-icra-care/article71835378.ece" target="_blank" rel="noopener">SBI&#x27;s ₹10,000 Crore Infrastructure Bonds Bag AAA Rating</a></h3>
+  <p class="card-summary">ICRA and CARE have assigned AAA ratings to SBI&#x27;s ₹10,000 crore infrastructure bond issue, citing the bank&#x27;s sovereign ownership, dominant market position, strong deposit franchise, adequate capital buffers, and improving asset quality.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-13" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-13">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Institutional Bond Investors</span></div><div class="bullet-effect">AAA tag makes these bonds eligible for conservative mandates at insurers, pension funds and provident funds, virtually guaranteeing full subscription at fine rates.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">SBI</span></div><div class="bullet-effect">Top-tier rating cuts SBI&#x27;s cost of long-term borrowing, widening the margin on infrastructure loans it funds with this paper.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Infrastructure Project Developers</span></div><div class="bullet-effect">Cheaper long-term capital on SBI&#x27;s books raises the likelihood of competitive lending rates on large project-finance deals in roads, ports and energy.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-14">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/govts-proposed-move-to-up-fdi-limit-in-public-sector-banks-may-seeforeignentities-taking-over-them-in-phases-aiboa/article71834597.ece" target="_blank" rel="noopener">AIBOA Warns FDI Cap Hike Could Cede PSBs to Foreign Control</a></h3>
+  <p class="card-summary">The All India Bank Officers&#x27; Association has urged the government to withdraw its proposed increase in FDI limits for public sector banks, warning it would enable foreign entities to acquire controlling stakes in these institutions in stages. The union argues PSBs are strategic national assets that must not be subjected to gradual foreign ownership.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-14" style="border-color:#8b1a1a; color:#8b1a1a">See Impact</button>
+    <span class="level-pill" style="color:#8b1a1a">HIGH IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-14">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#8b1a1a">HIGH IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">PSB Employees and Bank Unions</span></div><div class="bullet-effect">Foreign management of PSBs would likely restructure service conditions, pay scales, and collective bargaining rights for lakhs of bank officers and clerical staff.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">PSB Depositors and Small Savers</span></div><div class="bullet-effect">Millions of retail depositors chose PSBs precisely for implicit sovereign backing; a shift toward foreign ownership dilutes that safety perception and sovereign guarantee comfort.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Farmers, MSMEs, and Priority Sector Borrowers</span></div><div class="bullet-effect">Foreign-controlled banks face less political pressure to meet priority sector lending mandates, risking reduced credit flow to agriculture and small businesses that rely on PSB quotas.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Finance Ministry and Centre</span></div><div class="bullet-effect">The proposal faces coordinated resistance from powerful bank unions and nationalist political constituencies, raising the political cost of pushing this reform through before elections.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-25">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/klm-axiva-finvest-appoints-deepak-francis-as-chief-executive-officer/article71834959.ece" target="_blank" rel="noopener">KLM Axiva Finvest names Deepak Francis as new CEO</a></h3>
+  <p class="card-summary">KLM Axiva Finvest, a Kerala-based NBFC, has appointed Deepak Francis as its Chief Executive Officer. Francis carries over 26 years of experience in business development, operational leadership and geographic expansion.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-25" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-25">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">KLM Axiva Finvest Employees</span></div><div class="bullet-effect">New leadership with a growth and expansion mandate is likely to reshape internal teams and operational priorities.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">KLM Axiva Finvest Retail Borrowers</span></div><div class="bullet-effect">A CEO focused on geographic expansion may broaden the NBFC&#x27;s lending reach, potentially improving credit access in underserved markets.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-26">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/axis-bank-to-expand-in-madhya-pradesh-with-22-new-branches-next-fiscal/article71834051.ece" target="_blank" rel="noopener">Axis Bank adds 22 branches in Madhya Pradesh next fiscal</a></h3>
+  <p class="card-summary">Axis Bank will open 22 new branches in Madhya Pradesh in the next fiscal year, taking its total state network to nearly 300. The bank currently operates 276 branches across the state.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-26" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-26">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">MP Residents in Underserved Towns</span></div><div class="bullet-effect">New branches extend formal banking access to localities where Axis has limited or no presence, widening credit and savings options.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Local Job Seekers in Madhya Pradesh</span></div><div class="bullet-effect">Each new branch typically generates direct employment for tellers, officers and support staff, adding modest white-collar jobs in smaller towns.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="banking" data-tabs="banking" data-id="story-27">
+  <div class="tag-row"><span class="sec-tag" style="background:#2a6b5c">Banking</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/money-and-banking/kotak-mahindra-bank-gets-rbi-nod-for-up-to-999-indusind-bank-stake-acquisition/article71834024.ece" target="_blank" rel="noopener">RBI clears Kotak Mahindra to acquire up to 9.99% IndusInd stake</a></h3>
+  <p class="card-summary">RBI has approved Kotak Mahindra Bank&#x27;s acquisition of up to 9.99% stake in IndusInd Bank. The regulator has stipulated a one-year deadline to complete the major shareholding acquisition, after which the approval lapses.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-27" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-27">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">IndusInd Bank Shareholders</span></div><div class="bullet-effect">Kotak Mahindra&#x27;s entry as a near-10% institutional shareholder signals credibility at a time IndusInd has faced financial and regulatory scrutiny, lending support to investor confidence.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Kotak Mahindra Bank</span></div><div class="bullet-effect">The bank faces a binding one-year window to deploy significant capital into a peer institution, making this a time-pressured strategic commitment with no extension provision.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">IndusInd Bank Board and Management</span></div><div class="bullet-effect">A powerful, well-capitalised peer bank becoming a major shareholder introduces a new governance stakeholder who could influence strategy, board composition, and future direction.</div></div></div>
+  </div>
+</article>
+</div></section><section class="story-section" data-section="fintech" id="sec-fintech"><h2 class="sec-head">Fintech — Competing With SBI</h2><div class="story-grid">
+<article class="story" data-tab="fintech" data-tabs="fintech" data-id="story-31">
+  <div class="tag-row"><span class="sec-tag" style="background:#6b2a8b">Fintech</span></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/market/stock-market-news/incred-holdings-vs-poonawalla-fincorp-incred-holdings-ipo-nbfc-stock-11797593929380.html" target="_blank" rel="noopener">InCred Holdings Listing Invites Direct Comparison with Poonawalla Fincorp</a></h3>
+  <p class="card-summary">InCred Holdings debuted on exchanges on December 16, prompting a head-to-head comparison with Poonawalla Fincorp across growth, asset quality, profitability, and valuation. Poonawalla Fincorp currently trades at five times its IPO price, setting a high benchmark for the newer entrant.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-31" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-31">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Retail NBFC Stock Investors</span></div><div class="bullet-effect">Investors weighing entry into InCred Holdings must assess it against Poonawalla&#x27;s richer valuation history and established NPA track record.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">InCred Holdings</span></div><div class="bullet-effect">Post-listing price discovery will be shaped by how the market scores InCred&#x27;s growth and credit quality relative to Poonawalla&#x27;s premium multiples.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="fintech" data-tabs="fintech" data-id="story-32">
+  <div class="tag-row"><span class="sec-tag" style="background:#6b2a8b">Fintech</span></div>
+  <div class="source-line" style="color:#1a5c3a">MINT &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.livemint.com/companies/people/who-is-bhavesh-gupta-banking-veteran-who-led-paytm-and-is-now-appointed-as-rishihood-univs-innovation-council-chief-11797683169296.html" target="_blank" rel="noopener">Paytm Veteran Bhavesh Gupta Named Rishihood University Innovation Council Chief</a></h3>
+  <p class="card-summary">Bhavesh Gupta, former president of Paytm and a fintech industry veteran, has been appointed to head Rishihood University&#x27;s Innovation Council. He currently advises early-stage and pre-IPO companies across fintech, technology, manufacturing, and D2C sectors.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-32" style="border-color:#1a5c3a; color:#1a5c3a">See Impact</button>
+    <span class="level-pill" style="color:#1a5c3a">LOW IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-32">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#1a5c3a">LOW IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Rishihood University Students</span></div><div class="bullet-effect">Gupta&#x27;s fintech and startup network could widen industry mentorship and placement pathways for students in entrepreneurship programmes.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Early-Stage Fintech and D2C Founders</span></div><div class="bullet-effect">Gupta&#x27;s institutional role gives select startups a structured channel to access his advisory network and potential pre-IPO visibility.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="fintech" data-tabs="fintech" data-id="story-33">
+  <div class="tag-row"><span class="sec-tag" style="background:#6b2a8b">Fintech</span></div>
+  <div class="source-line" style="color:#8b1a1a">BUSINESS LINE &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://www.thehindubusinessline.com/news/national/bjp-credits-modi-government-with-lifting-50-crore-out-of-poverty/article71836111.ece" target="_blank" rel="noopener">BJP Formalises Poverty-Reduction Record as Core Election Pitch</a></h3>
+  <p class="card-summary">BJP&#x27;s executive resolution officially credits the Modi government with lifting 50 crore people out of poverty, embedding the welfare track record as a central electoral narrative. The resolution also takes aim at critics, signalling an aggressive posture ahead of upcoming electoral cycles.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-33" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-33">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Ruling BJP</span></div><div class="bullet-effect">Formalising welfare achievements in a party resolution anchors campaign messaging and gives state units a unified script for upcoming elections.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Opposition Parties</span></div><div class="bullet-effect">BJP&#x27;s formal adoption of a contested 50-crore poverty-reduction claim forces rivals to mount a data-backed counter-narrative or cede the welfare ground.</div></div><div class="bullet" style="background:#e8f5e9"><div class="bullet-head"><span class="bullet-icon" style="color:#1a5c3a">▲</span><span class="bullet-who" style="color:#1a5c3a">Welfare Scheme Beneficiaries</span></div><div class="bullet-effect">Voters receiving benefits under PM Awas, Jan Dhan, and free ration schemes become the explicit political constituency BJP is mobilising, likely intensifying outreach to this segment.</div></div></div>
+  </div>
+</article>
+
+<article class="story" data-tab="fintech" data-tabs="fintech" data-id="story-34">
+  <div class="tag-row"><span class="sec-tag" style="background:#6b2a8b">Fintech</span></div>
+  <div class="source-line" style="color:#c47a1a">ECONOMIC TIMES &middot; Sat, 19 Dec 2026</div>
+  <h3 class="card-headline"><a href="https://economictimes.indiatimes.com/world/us/modern-nostradamus-shocking-predictions-for-2027-athos-salom-says-72-hour-power-cut-cyberattack-new-disease-and-water-shortage-may-happen-next-year/articleshow/136877724.cms" target="_blank" rel="noopener">Analysts Flag 72-Hour Blackout and Cyberattack Risks for 2027</a></h3>
+  <p class="card-summary">A forecast report identifies a potential 72-hour nationwide power blackout and large-scale cyberattacks among the top risks facing India in 2027. The assessment points to deepening vulnerabilities in critical infrastructure and digital networks as the new year approaches.</p>
+  <div class="card-foot">
+    <button class="impact-toggle" data-target="impact-story-34" style="border-color:#c47a1a; color:#c47a1a">See Impact</button>
+    <span class="level-pill" style="color:#c47a1a">MEDIUM IMPACT</span>
+  </div>
+  <div class="impact-panel" id="impact-story-34">
+    <div class="impact-head">
+      <span class="impact-label">IMPACT ANALYSIS</span>
+      <span class="impact-level" style="color:#c47a1a">MEDIUM IMPACT</span>
+    </div>
+    <div class="bullets"><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">Hospitals and Healthcare Facilities</span></div><div class="bullet-effect">A 72-hour power outage would overwhelm backup generator capacity, directly endangering patients on life support and in intensive care.</div></div><div class="bullet" style="background:#fdecea"><div class="bullet-head"><span class="bullet-icon" style="color:#8b1a1a">▼</span><span class="bullet-who" style="color:#8b1a1a">IT Sector and Digital Businesses</span></div><div class="bullet-effect">Elevated cyberattack risk forecasts for 2027 could trigger pre-emptive security audits, compliance costs, and business continuity overhauls across enterprises.</div></div><div class="bullet" style="background:#f5f0e8"><div class="bullet-head"><span class="bullet-icon" style="color:#6b5c44">◆</span><span class="bullet-who" style="color:#6b5c44">Central Government and CERT-In</span></div><div class="bullet-effect">High-profile risk predictions create political pressure to accelerate grid resilience investment and strengthen the national cyber defence framework before 2027.</div></div></div>
+  </div>
+</article>
+</div></section>
+<section class="story-section" data-section="events" id="sec-events">
+  <h2 class="sec-head">Mumbai Events &amp; Outings</h2>
+  <div class="events-grid">
+<div class="event-card">
+  <div class="ev-stripe" style="background:#6b2a8b">
+    <span class="ev-cat">WINE &amp; DINE</span>
+    <span class="ev-urgency" style="background:#8b1a1a">Book Now</span>
+  </div>
+  <div class="ev-body">
+    <div class="ev-title">New Year&#x27;s Eve Gala Dinner at The Oberoi Mumbai</div>
+    <div class="ev-meta">
+      <span>📍 Fenix Restaurant, The Oberoi Mumbai, Nariman Point</span>
+      <span>📅 December 31, 2026</span>
+      <span>🕐 7:00 PM onwards</span>
+    </div>
+    <div class="ev-row">
+      <span class="ev-stars" title="4.6/5"><span class="star-glyphs">★★★★★</span><span class="star-num">4.6</span></span>
+      <span class="ev-crowd"><span class="crowd-label">CROWD</span><span class="crowd-bar"><span class="crowd-fill" style="width:25%;background:#1a5c3a"></span></span><span class="crowd-text" style="color:#1a5c3a">Quiet</span></span>
+    </div>
+    <div class="ev-pricing">
+      <span class="ev-price">💰 From Rs 19,500 per person</span>
+      <span class="ev-source">via The Oberoi Mumbai / Esquire India</span>
+    </div>
+    <div class="ev-desc">A black-tie New Year&#x27;s Eve gala at The Oberoi&#x27;s signature Fenix restaurant, overlooking the Arabian Sea along Marine Drive, featuring a multi-course dinner with premium wine pairings and live music. The evening culminates in a champagne toast at midnight with panoramic views of the illuminated seafront.</div>
+    <div class="ev-tags"><span class="ev-tag">Fine Dining</span><span class="ev-tag">New Year&#x27;s Eve</span><span class="ev-tag">Luxury</span><span class="ev-tag">Client Entertainment</span><span class="ev-tag">Marine Drive</span></div>
+    <div class="ev-planner" id="ev-plan-0"><div class="ev-planner-label">PLANNER&apos;S NOTE</div><div>Covers are extremely limited — call the hotel directly now to secure a window table, which is non-negotiable for client hosting. Dress code is smart formal or black tie. Valet parking is available but Uber drop-off is smoother given New Year&#x27;s Eve traffic on Marine Drive.</div></div>
+    <div class="ev-foot">
+      <button class="ev-toggle" data-target="ev-plan-0" style="border-color:#6b2a8b;color:#6b2a8b">💡 Planner&apos;s Note</button>
+      <a class="ev-link" href="https://www.esquireindia.co.in/lifestyle/travel/5-luxury-hotels-for-christmas-and-new-year-2027-brunches-gala-dinners-and-prices" target="_blank" rel="noopener">View &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="event-card">
+  <div class="ev-stripe" style="background:#1a3a5c">
+    <span class="ev-cat">CLASSICAL MUSIC</span>
+    <span class="ev-urgency" style="background:#c47a1a">Filling Fast</span>
+  </div>
+  <div class="ev-body">
+    <div class="ev-title">Candlelight: Tribute to A.R. Rahman</div>
+    <div class="ev-meta">
+      <span>📍 Royal Opera House, Girgaon, Mumbai</span>
+      <span>📅 January 15, 2027</span>
+      <span>🕐 6:00 PM</span>
+    </div>
+    <div class="ev-row">
+      <span class="ev-stars" title="4.7/5"><span class="star-glyphs">★★★★★</span><span class="star-num">4.7</span></span>
+      <span class="ev-crowd"><span class="crowd-label">CROWD</span><span class="crowd-bar"><span class="crowd-fill" style="width:50%;background:#c47a1a"></span></span><span class="crowd-text" style="color:#c47a1a">Moderate</span></span>
+    </div>
+    <div class="ev-pricing">
+      <span class="ev-price">💰 Rs 1,100 - Rs 9,999</span>
+      <span class="ev-source">via LiveYourCity / Royal Opera House Mumbai</span>
+    </div>
+    <div class="ev-desc">An intimate 60-minute candlelight concert in which a live string ensemble performs A.R. Rahman&#x27;s most celebrated compositions inside Mumbai&#x27;s only surviving heritage opera house, the entire hall illuminated by flameless candles. The setting transforms the 150-year-old auditorium into one of the most atmospheric live music experiences in the city.</div>
+    <div class="ev-tags"><span class="ev-tag">A.R. Rahman</span><span class="ev-tag">Heritage Venue</span><span class="ev-tag">Live Music</span><span class="ev-tag">Candlelight</span><span class="ev-tag">Client Entertainment</span></div>
+    <div class="ev-planner" id="ev-plan-1"><div class="ev-planner-label">PLANNER&apos;S NOTE</div><div>Doors open at 5:30 PM and late entry is strictly not permitted — aim to arrive by 5:45 PM. Premium box seats at Rs 9,999 offer the best sightlines and are the right call for client hosting. Post-show, Horniman Circle and Colaba are within 15 minutes for dinner at Trishna or The Table. Street parking in Girgaon is limited; Uber drop-off at the Opera House gate is the cleanest option.</div></div>
+    <div class="ev-foot">
+      <button class="ev-toggle" data-target="ev-plan-1" style="border-color:#1a3a5c;color:#1a3a5c">💡 Planner&apos;s Note</button>
+      <a class="ev-link" href="https://liveyourcity.com/m/663350" target="_blank" rel="noopener">View &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="event-card">
+  <div class="ev-stripe" style="background:#8b1a1a">
+    <span class="ev-cat">CONCERT</span>
+    <span class="ev-urgency" style="background:#c47a1a">Filling Fast</span>
+  </div>
+  <div class="ev-body">
+    <div class="ev-title">Lollapalooza India 2027 — 5th Edition</div>
+    <div class="ev-meta">
+      <span>📍 Mahalaxmi Race Course, Mumbai</span>
+      <span>📅 January 23-24, 2027</span>
+      <span>🕐 2:00 PM onwards</span>
+    </div>
+    <div class="ev-row">
+      <span class="ev-stars" title="4.5/5"><span class="star-glyphs">★★★★☆</span><span class="star-num">4.5</span></span>
+      <span class="ev-crowd"><span class="crowd-label">CROWD</span><span class="crowd-bar"><span class="crowd-fill" style="width:75%;background:#8b1a1a"></span></span><span class="crowd-text" style="color:#8b1a1a">Busy</span></span>
+    </div>
+    <div class="ev-pricing">
+      <span class="ev-price">💰 Rs 6,999 - Rs 48,999</span>
+      <span class="ev-source">via BookMyShow / Timeout Mumbai</span>
+    </div>
+    <div class="ev-desc">India&#x27;s premier international music festival returns for its fifth edition with a headline-stacked two-day lineup featuring Olivia Dean, Limp Bizkit, Fontaines D.C., 5 Seconds of Summer, KATSEYE and Steve Angello across four stages. Over 40 performances spanning indie rock, pop and electronic genres in one of Mumbai&#x27;s most anticipated annual events.</div>
+    <div class="ev-tags"><span class="ev-tag">International Artists</span><span class="ev-tag">Music Festival</span><span class="ev-tag">Olivia Dean</span><span class="ev-tag">Limp Bizkit</span><span class="ev-tag">BookMyShow</span></div>
+    <div class="ev-planner" id="ev-plan-2"><div class="ev-planner-label">PLANNER&apos;S NOTE</div><div>Lolla Platinum (Rs 48,999) or Lolla VIP passes include dedicated viewing decks, private restrooms and hospitality lounges — the only sensible choice for client outings at this scale. The Willingdon Club is a 10-minute drive for a pre-festival lunch. Avoid driving to the venue; Mahalaxmi Railway Station is walking distance and BMS-linked cab zones are set up at the Race Course gates.</div></div>
+    <div class="ev-foot">
+      <button class="ev-toggle" data-target="ev-plan-2" style="border-color:#8b1a1a;color:#8b1a1a">💡 Planner&apos;s Note</button>
+      <a class="ev-link" href="https://www.timeout.com/mumbai/news/lollapalooza-india-2027-drops-lineup-olivia-dean-katseye-and-more-to-perform-092226" target="_blank" rel="noopener">View &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="event-card">
+  <div class="ev-stripe" style="background:#8b1a1a">
+    <span class="ev-cat">CONCERT</span>
+    <span class="ev-urgency" style="background:#8b1a1a">Book Now</span>
+  </div>
+  <div class="ev-body">
+    <div class="ev-title">Gorillaz — The Mountain Tour 2027</div>
+    <div class="ev-meta">
+      <span>📍 Jio World Garden, BKC, Mumbai</span>
+      <span>📅 January 27, 2027</span>
+      <span>🕐 6:00 PM (Gates open 4:00 PM)</span>
+    </div>
+    <div class="ev-row">
+      <span class="ev-stars" title="4.8/5"><span class="star-glyphs">★★★★★</span><span class="star-num">4.8</span></span>
+      <span class="ev-crowd"><span class="crowd-label">CROWD</span><span class="crowd-bar"><span class="crowd-fill" style="width:75%;background:#8b1a1a"></span></span><span class="crowd-text" style="color:#8b1a1a">Busy</span></span>
+    </div>
+    <div class="ev-pricing">
+      <span class="ev-price">💰 Rs 4,000 - Rs 26,500</span>
+      <span class="ev-source">via District by Zomato</span>
+    </div>
+    <div class="ev-desc">Grammy-nominated British art-rock collective Gorillaz bring their celebrated &#x27;The Mountain Tour&#x27; to Mumbai&#x27;s premier outdoor amphitheatre for one night only, featuring a spectacular live band, animated visuals and a rotating cast of collaborators. A rare and likely once-in-a-decade India appearance by one of the most inventive live acts in the world.</div>
+    <div class="ev-tags"><span class="ev-tag">International Concert</span><span class="ev-tag">Gorillaz</span><span class="ev-tag">BKC</span><span class="ev-tag">Live Experience</span><span class="ev-tag">District Zomato</span></div>
+    <div class="ev-planner" id="ev-plan-3"><div class="ev-planner-label">PLANNER&apos;S NOTE</div><div>Jio World Garden in BKC is Mumbai&#x27;s cleanest and most accessible concert venue — ample paid parking in adjacent HSBC and Platina towers, well-lit exit lanes, and seamless cab pick-up post-show. Early Bird Lounge (Rs 26,500) is the right tier for clients — dedicated area, premium sightlines. BKC&#x27;s restaurant row (Bastian, Nara, Bayroute) is ideal for a pre-show dinner; book by 4 PM to allow comfortable transit to gates.</div></div>
+    <div class="ev-foot">
+      <button class="ev-toggle" data-target="ev-plan-3" style="border-color:#8b1a1a;color:#8b1a1a">💡 Planner&apos;s Note</button>
+      <a class="ev-link" href="https://www.district.in/events/gorillaz-the-mountain-tour-mumbai-2027-buy-tickets" target="_blank" rel="noopener">View &rarr;</a>
+    </div>
+  </div>
+</div>
+
+<div class="event-card">
+  <div class="ev-stripe" style="background:#2a6b5c">
+    <span class="ev-cat">ART &amp; CULTURE</span>
+    <span class="ev-urgency" style="background:#1a3a5c">Free Entry</span>
+  </div>
+  <div class="ev-body">
+    <div class="ev-title">Kala Ghoda Arts Festival 2027 — MultipliCity</div>
+    <div class="ev-meta">
+      <span>📍 Kala Ghoda Precinct, Fort, South Mumbai</span>
+      <span>📅 January 30 - February 7, 2027</span>
+      <span>🕐 11:00 AM onwards daily</span>
+    </div>
+    <div class="ev-row">
+      <span class="ev-stars" title="4.4/5"><span class="star-glyphs">★★★★☆</span><span class="star-num">4.4</span></span>
+      <span class="ev-crowd"><span class="crowd-label">CROWD</span><span class="crowd-bar"><span class="crowd-fill" style="width:75%;background:#8b1a1a"></span></span><span class="crowd-text" style="color:#8b1a1a">Busy</span></span>
+    </div>
+    <div class="ev-pricing">
+      <span class="ev-price">💰 Free Entry</span>
+      <span class="ev-source">via India Art Review / Kala Ghoda Association</span>
+    </div>
+    <div class="ev-desc">Mumbai&#x27;s most beloved nine-day open-air arts festival, now in its 26th edition, spreads across the heritage Kala Ghoda precinct with over 400 programmes in music, dance, theatre, film, literature, installations and street art under the theme &#x27;MultipliCity: Same Streets. New Energy.&#x27; Principal venues include Jehangir Art Gallery, CSMVS Museum and Cross Maidan open stage.</div>
+    <div class="ev-tags"><span class="ev-tag">Arts Festival</span><span class="ev-tag">Heritage</span><span class="ev-tag">Fort</span><span class="ev-tag">Free Event</span><span class="ev-tag">Culture &amp; Networking</span></div>
+    <div class="ev-planner" id="ev-plan-4"><div class="ev-planner-label">PLANNER&apos;S NOTE</div><div>Weekday mornings (10 AM–1 PM) offer the best experience — relaxed, navigable and excellent for a curated walk with a client or guest from out of town. Fort&#x27;s dining circuit is steps away: Britannia &amp; Co. for nostalgia, Trishna for seafood, or The Table for a modern sit-down. Metro Line 3&#x27;s Hutatma Chowk station is the most practical approach; private vehicles are inadvisable as the entire precinct goes pedestrian during festival days.</div></div>
+    <div class="ev-foot">
+      <button class="ev-toggle" data-target="ev-plan-4" style="border-color:#2a6b5c;color:#2a6b5c">💡 Planner&apos;s Note</button>
+      <a class="ev-link" href="https://indiaartreview.com/stories/kala-ghoda-arts-festival-2027-dates-theme-and-what-to-expect/" target="_blank" rel="noopener">View &rarr;</a>
+    </div>
+  </div>
+</div>
+</div>
+  <div class="events-legend">
+    <strong>How to read:</strong> ★ Rating reflects editorial estimate based on lineup &amp; past editions.
+    🔥 Book Now = sells out fast. ⚡ Filling Fast = limited seats. ✅ Available = comfortable booking window.
+  </div>
+</section>
+
+  </main>
+
+  <footer>The Mumbai Daily</footer>
+</div>
+
+<script>
+  // Print mode: ?print=1 keeps everything expanded for PDF rendering
+  var IS_PRINT = location.search.indexOf('print=1') !== -1;
+  if (!IS_PRINT) {
+    document.querySelectorAll('.impact-panel').forEach(p => p.hidden = true);
+    document.querySelectorAll('.ev-planner').forEach(p => p.hidden = true);
+  }
+
+  var btt = document.getElementById('back-to-top');
+  window.addEventListener('scroll', function() {
+    btt.style.display = window.scrollY > 300 ? 'block' : 'none';
+  });
+  btt.addEventListener('click', function() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  });
+
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const target = document.querySelector(btn.getAttribute('href'));
+      if (target) {
+        const offset = 60;
+        const y = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({top: y, behavior: 'smooth'});
+      }
+    });
+  });
+
+  document.querySelectorAll('.impact-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panel = document.getElementById(btn.dataset.target);
+      const open = !panel.hidden;
+      panel.hidden = open;
+      btn.textContent = open ? 'See Impact' : 'Hide Impact';
+      btn.classList.toggle('open', !open);
+    });
+  });
+
+  document.querySelectorAll('.ev-toggle').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const panel = document.getElementById(btn.dataset.target);
+      const open = !panel.hidden;
+      panel.hidden = open;
+      btn.textContent = open ? "💡 Planner's Note" : "✕ Close";
+      btn.classList.toggle('open', !open);
+    });
+  });
+</script>
+</body></html>
